@@ -17,6 +17,7 @@ find_package(geometry_msgs REQUIRED)
 # Declare message files (relative to 'msg/' directory)
 set(message_list
   "msg/TrajectoryPoint.msg"
+  "msg/Trajectory.msg"
   "msg/PositionCommand.msg"
 )
 
